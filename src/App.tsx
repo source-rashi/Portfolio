@@ -1,9 +1,9 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import {
   Menu, X, Github, Linkedin, Mail, Phone, MapPin, Code, Database, Server, Globe, Award,
-  BookOpen, Briefcase, ChevronDown, ExternalLink, Star, Users, Trophy, Target, Shield,
-  Brain, Cpu, Terminal, GitBranch, Layers, Smartphone, Cloud, BarChart3, FileText,
-  CheckCircle, ArrowRight, Sparkles, Rocket, Heart
+  BookOpen, Briefcase, ChevronDown, Users, Trophy, Target, Shield, Brain, Cpu, Terminal,
+  GitBranch, Layers, Smartphone, Cloud, BarChart3, FileText, CheckCircle, ArrowRight,
+  Sparkles, Rocket, Heart
 } from 'lucide-react';
 
 const Portfolio = () => {
@@ -58,7 +58,7 @@ const Portfolio = () => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const scrollToSection = (sectionId) => {
+  const scrollToSection = (sectionId: string) => {
     const element = document.getElementById(sectionId);
     if (element) {
       element.scrollIntoView({ behavior: 'smooth' });
@@ -105,7 +105,7 @@ const Portfolio = () => {
       image: 'https://images.pexels.com/photos/60504/security-protection-anti-virus-software-60504.jpeg?auto=compress&cs=tinysrgb&w=800',
       tech: ['Python', 'Flask', 'Machine Learning', 'HTML/CSS', 'JavaScript'],
       features: ['Real-time email scanning', 'ML-powered threat detection', 'Bulk email management', 'Intuitive dashboard'],
-      github: 'https://github.com/source-rashi/SpamMail-Detection', // TODO: Add GitHub repository link here
+      github: 'https://github.com/source-rashi/SpamMail-Detection',
       live: '#', // TODO: Add live demo link here
       category: 'Cybersecurity'
     },
@@ -116,7 +116,7 @@ const Portfolio = () => {
       image: 'https://images.pexels.com/photos/8386440/pexels-photo-8386440.jpeg?auto=compress&cs=tinysrgb&w=800',
       tech: ['React.js', 'Node.js', 'MongoDB', 'XceptionNet', 'Computer Vision'],
       features: ['Deepfake video detection', 'Scam content analysis', 'Real-time processing', 'Threat scoring system'],
-      github: 'https://github.com/source-rashi/Vastav-AI', // TODO: Add GitHub repository link here
+      github: 'https://github.com/source-rashi/Vastav-AI',
       live: '#', // TODO: Add live demo link here
       category: 'AI/ML'
     },
@@ -127,7 +127,7 @@ const Portfolio = () => {
       image: 'https://images.pexels.com/photos/5428836/pexels-photo-5428836.jpeg?auto=compress&cs=tinysrgb&w=800',
       tech: ['Node.js', 'Express', 'MongoDB', 'React.js', 'WebRTC'],
       features: ['Dynamic question shuffling', 'Secure exam environment', 'Auto-evaluation', 'Real-time monitoring'],
-      github: 'https://github.com/source-rashi/ExamZone', // TODO: Add GitHub repository link here
+      github: 'https://github.com/source-rashi/ExamZone',
       live: '#', // TODO: Add live demo link here
       category: 'Full-Stack'
     }
@@ -219,7 +219,7 @@ const Portfolio = () => {
           <div className="mb-8">
             <div className="w-32 h-32 mx-auto mb-6 rounded-full bg-gradient-to-r from-blue-500 to-purple-500 p-1">
               <img 
-                src="src\RashiPhoto.jpg" 
+                src="src/RashiPhoto.jpg" 
                 alt="Rashi Agrawal" 
                 className="w-full h-full rounded-full object-cover"
               />
@@ -613,7 +613,6 @@ const Portfolio = () => {
                         <Linkedin className="w-5 h-5" />
                       </a>
                       <a href="https://github.com/source-rashi" className="w-12 h-12 bg-slate-700/50 rounded-full flex items-center justify-center hover:bg-slate-600/50 transition-all duration-300 transform hover:scale-110">
-                        {/* TODO: Add GitHub profile link here */}
                         <Github className="w-5 h-5" />
                       </a>
                     </div>
